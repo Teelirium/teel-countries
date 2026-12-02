@@ -1,4 +1,5 @@
 export const VISITED_COUNTRIES = [
+  ["2026", "12", "Narita Top Road"],
   ["2026", "11", "Tokai Teio"],
   ["2026", "10", "Miss Devran"],
   ["2026", "09", "Miss Devran"],
